@@ -1,0 +1,440 @@
+@media (max-width: 700px) {
+  body {
+    font-size: 1.05em;
+    margin: 0;
+    padding: 0;
+  }
+  #app {
+    max-width: 100%;
+    margin: 0;
+    padding: 0 4px;
+  }
+  h1 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    margin-left: 0;
+    text-align: center;
+  }
+  .sectionContainer {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .card {
+    padding: 12px 6px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  }
+  button,
+  #addRow,
+  #clearAll {
+    padding: 10px 16px;
+    font-size: 1em;
+    border-radius: 10px;
+    margin: 4px 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  table {
+    font-size: 1em;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    background: #fff;
+  }
+  th,
+  td {
+    padding: 10px 6px;
+    min-width: 70px;
+    text-align: left;
+  }
+  input,
+  select {
+    font-size: 1em;
+    padding: 8px 10px;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .info-card {
+    padding: 12px 6px;
+    border-radius: 10px;
+    font-size: 1em;
+    width: 100%;
+  }
+  .info-label {
+    font-size: 1em;
+  }
+  .info-value {
+    font-size: 1.15em;
+  }
+  #memoSection ul li {
+    margin-bottom: 1em;
+    line-height: 1.3em;
+  }
+  footer {
+    font-size: 1em;
+    margin-top: 20px;
+  }
+  ul {
+    padding-left: 14px;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    padding: 20px 18px;
+    margin-bottom: 18px;
+  }
+  button {
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 7px 18px;
+    font-size: 1em;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #444;
+  }
+
+  #addRow {
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 7px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  #clearAll {
+    background: #fff;
+    color: #222;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 7px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  #addRow:hover {
+    background: #444;
+  }
+  #clearAll:hover {
+    background: #444;
+    color: #fff;
+    border-color: #444;
+  }
+
+  .preset-label {
+    display: block;
+    text-align: right;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin-top: 8px;
+    font-size: 1em;
+  }
+  th,
+  td {
+    border-bottom: 1px solid #eee;
+    padding: 8px 4px;
+    text-align: left;
+  }
+
+  th {
+    font-weight: 600;
+    color: #666;
+    text-align: left;
+  }
+  input,
+  select {
+    font-size: 1em;
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    transition: border 0.2s;
+    width: 80%;
+  }
+  input:focus,
+  select:focus {
+    border-color: #888;
+    outline: none;
+  }
+  .section-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .info-card {
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 16px 10px;
+    background: #fafafa;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    width: 100%;
+  }
+  .info-label {
+    font-size: 0.95em;
+    color: #888;
+  }
+  .info-value {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #222;
+  }
+
+  .unit-label {
+    font-size: 0.95em;
+    color: #555;
+    text-align: right;
+    display: block;
+    margin: 1%;
+  }
+
+  #dilutionSection label {
+    font-size: 0.95em;
+    color: #555;
+    text-align: left;
+    display: block;
+    margin: 1%;
+  }
+  #useTargetVol {
+    width: 10%;
+  }
+
+  #targetVol:disabled {
+    background: #f0f0f0;
+    border-color: #ccc;
+    color: #999;
+  }
+
+  #resultGrid {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  #memoSection ul li {
+    margin-bottom: 1.5em;
+    line-height: 1.4em;
+  }
+  footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 32px;
+  }
+
+  .desc {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    line-height: 1.3em;
+  }
+}
+@media (min-width: 700px) {
+  .sectionContainer {
+    display: grid;
+    grid-template-columns: 0.7fr 0.5fr;
+    gap: 24px;
+    align-items: stretch;
+    justify-content: center;
+  }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #f7f7f7;
+    color: #222;
+    margin: 2%;
+    padding: 0;
+  }
+  #app {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 16px;
+  }
+  h1 {
+    font-size: 2.2em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-left: 1%;
+  }
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    padding: 20px 18px;
+    margin-bottom: 18px;
+  }
+  button {
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 7px 18px;
+    font-size: 1em;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #444;
+  }
+
+  #addRow {
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 7px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  #clearAll {
+    background: #fff;
+    color: #222;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 7px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  #addRow:hover {
+    background: #444;
+  }
+  #clearAll:hover {
+    background: #444;
+    color: #fff;
+    border-color: #444;
+  }
+
+  .preset-label {
+    display: block;
+    text-align: right;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin-top: 8px;
+    font-size: 1em;
+  }
+  th,
+  td {
+    border-bottom: 1px solid #eee;
+    padding: 8px 4px;
+    text-align: left;
+  }
+
+  th {
+    font-weight: 600;
+    color: #666;
+    text-align: left;
+  }
+  input,
+  select {
+    font-size: 1em;
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    transition: border 0.2s;
+  }
+  input:focus,
+  select:focus {
+    border-color: #888;
+    outline: none;
+  }
+  .section-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .info-card {
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 16px 10px;
+    background: #fafafa;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    width: 100%;
+  }
+  .info-label {
+    font-size: 0.95em;
+    color: #888;
+  }
+  .info-value {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #222;
+  }
+
+  .unit-label {
+    font-size: 0.95em;
+    color: #555;
+    text-align: right;
+    display: block;
+    margin: 1%;
+  }
+
+  #dilutionSection label {
+    font-size: 0.95em;
+    color: #555;
+    text-align: left;
+    display: block;
+    margin: 1%;
+  }
+
+  #targetVol:disabled {
+    background: #f0f0f0;
+    border-color: #ccc;
+    color: #999;
+  }
+
+  #resultGrid {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  #memoSection ul li {
+    margin-bottom: 1.5em;
+    line-height: 1.4em;
+  }
+  footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 32px;
+  }
+  .desc {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    line-height: 1.3em;
+  }
+}
